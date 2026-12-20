@@ -10,7 +10,7 @@
 
 ### Web Developer | Open Source Contributor
 
-- I am an open-source contributor and Computer Science undergraduate passionate about building scalable systems, modern UI/UX, and impactful community projects.
+- I am an open-source contributor and Computer Science undergraduate passionate about building scalable systems, modern UI/UX, design impactful community projects.
 - I have contributed to Hacktoberfest '25, Open-Odyssey 2.0 '25 (Rank 26), GirlScript Summer of Code '25 (Rank 2043/3400+), and Winter of Code Social '25.
 - I have taken leadership roles as Project Admin, Mentor, and Community Manager, guiding contributors, managing repositories, and improving collaboration workflows.
 - I aim to build meaningful open-source projects and support the developer community.
