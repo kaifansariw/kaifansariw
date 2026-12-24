@@ -55,7 +55,7 @@ If you find my projects helpful, consider sponsoring me! Your support helps me d
 
 [![Holopin badges](https://holopin.me/kaifansariw)](https://holopin.io/@kaifansariw)
 
-## 🏅 Badges
+## Badges
 
 <div align="center">
 
